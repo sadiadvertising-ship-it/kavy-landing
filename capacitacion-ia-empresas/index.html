@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Capacitación en inteligencia artificial para empresas | ChatGPT, Claude y Gemini | KAVY CORP</title>
+  <meta name="description" content="Capacitación en inteligencia artificial para equipos directivos y analistas: ChatGPT, Claude y Gemini aplicados al trabajo diario. Virtual en vivo desde Cali para toda Colombia, con certificado de asistencia y tarifa por grupo." />
+  <meta name="theme-color" content="#F5F0E6" />
+  <link rel="canonical" href="https://www.kavycorp.com/capacitacion-ia-empresas/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Capacitación en IA para empresas — KAVY CORP" />
+  <meta property="og:description" content="ChatGPT, Claude y Gemini para directivos y analistas. 4 sesiones virtuales en vivo, con ejemplos de su empresa y certificado de asistencia." />
+  <meta property="og:url" content="https://www.kavycorp.com/capacitacion-ia-empresas/" />
+  <meta property="og:locale" content="es_CO" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23FF5C28'/%3E%3Cpath d='M10 7v18M10 16l11-9M10 16l11 9' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.kavycorp.com/#org",
+        "name": "KAVY CORP",
+        "url": "https://www.kavycorp.com/",
+        "telephone": "+57 300 576 8886",
+        "address": { "@type": "PostalAddress", "addressLocality": "Cali", "addressRegion": "Valle del Cauca", "addressCountry": "CO" }
+      },
+      {
+        "@type": "Course",
+        "name": "Capacitación en inteligencia artificial para empresas",
+        "description": "Uso de ChatGPT, Claude y Gemini en el trabajo diario para equipos directivos y analistas: análisis de información, productividad, manejo de datos de la empresa y taller con procesos propios.",
+        "inLanguage": "es",
+        "provider": { "@id": "https://www.kavycorp.com/#org" },
+        "educationalCredentialAwarded": "Certificado de asistencia",
+        "hasCourseInstance": {
+          "@type": "CourseInstance",
+          "courseMode": "Online",
+          "courseWorkload": "PT8H",
+          "instructor": { "@type": "Person", "name": "Diego Burbano", "url": "https://www.kavycorp.com/diego/" }
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "¿Cuánto cuesta la capacitación en IA para empresas?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Se cobra una tarifa por grupo según el número de personas, no por persona. Escríbanos por WhatsApp con el tamaño del grupo y le enviamos la cotización." } },
+          { "@type": "Question", "name": "¿Hay que pagar ChatGPT, Claude o Gemini para tomarla?",
+            "acceptedAnswer": { "@type": "Answer", "text": "No. Las sesiones funcionan con las versiones gratuitas. Si la empresa ya paga alguna, trabajamos sobre esa." } },
+          { "@type": "Question", "name": "¿Qué pasa con la información confidencial de la empresa?",
+            "acceptedAnswer": { "@type": "Answer", "text": "La primera sesión cubre qué datos no se deben subir a estas herramientas y cómo configurarlas para que no usen las conversaciones para entrenar. En los ejercicios se usan datos de ejemplo o anonimizados." } },
+          { "@type": "Question", "name": "¿Entregan certificado?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Sí. Cada participante que asiste a las sesiones recibe un certificado de asistencia emitido por KAVY CORP." } },
+          { "@type": "Question", "name": "¿Es presencial o virtual?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Es virtual en vivo por Google Meet, Microsoft Teams o Zoom, para empresas de cualquier ciudad de Colombia." } }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg:      #F5F0E6;
+      --bg2:     #EFE8D8;
+      --ink:     #15110C;
+      --orange:  #FF5C28;
+      --cyan:    #1AAEC2;
+      --green:   #1FA84B;
+      --purple:  #6C4DF2;
+      --yellow:  #FFC83D;
+      --shadow:  5px 5px 0 var(--ink);
+      --shadow-lg: 8px 8px 0 var(--ink);
+      --shadow-sm: 3px 3px 0 var(--ink);
+      --bd:      2.5px solid var(--ink);
+      --disp:    'Syne', sans-serif;
+      --body:    'Space Grotesk', system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--body); background: var(--bg); color: var(--ink);
+      line-height: 1.55; -webkit-font-smoothing: antialiased; overflow-x: hidden;
+      position: relative;
+    }
+    a { text-decoration: none; color: inherit; }
+    ::selection { background: var(--purple); color: #fff; }
+
+    /* ── Paper grain ── */
+    .grain {
+      position: fixed; inset: 0; z-index: 1; pointer-events: none;
+      opacity: .42; mix-blend-mode: multiply;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      background-size: 140px;
+    }
+
+    .wrap { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 28px; position: relative; z-index: 2; }
+    section { position: relative; z-index: 2; }
+
+    /* ── Buttons ── */
+    .btn {
+      display: inline-flex; align-items: center; gap: 9px;
+      font-family: var(--disp); font-weight: 700; font-size: 15px;
+      padding: 14px 26px; border: var(--bd); border-radius: 100px;
+      cursor: pointer; transition: transform .12s ease, box-shadow .12s ease;
+      background: #fff; color: var(--ink); box-shadow: var(--shadow);
+    }
+    .btn:hover  { transform: translate(-2px,-2px); box-shadow: 7px 7px 0 var(--ink); }
+    .btn:active { transform: translate(2px,2px); box-shadow: 2px 2px 0 var(--ink); }
+    .btn-purple { background: var(--purple); color: #fff; }
+
+    /* ── HEADER ── */
+    header { position: sticky; top: 0; z-index: 50; background: var(--bg); border-bottom: var(--bd); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .brand { display: flex; align-items: center; gap: 11px; }
+    .brand-icon { width: 40px; height: 40px; border: var(--bd); border-radius: 9px; flex: 0 0 auto; box-shadow: var(--shadow-sm); }
+    .brand-txt { font-family: var(--disp); font-weight: 800; font-size: 20px; letter-spacing: -.02em; line-height: 1; }
+    .brand-txt small { display: block; font-family: var(--body); font-weight: 600; font-size: 9.5px; letter-spacing: .22em; text-transform: uppercase; color: var(--orange); margin-top: 3px; }
+    .nav-links { display: flex; align-items: center; gap: 30px; }
+    .nav-links a { font-family: var(--disp); font-weight: 600; font-size: 15px; transition: color .12s; }
+    .nav-links a:hover { color: var(--purple); }
+    .nav-cta { display: flex; gap: 12px; align-items: center; }
+    .nav-toggle { display: none; background: none; border: 0; color: var(--ink); cursor: pointer; }
+
+    /* ── HERO ── */
+    .hero { padding: 80px 0 76px; overflow: hidden; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0,1.15fr) minmax(0,.85fr); gap: 48px; align-items: center; }
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--disp); font-weight: 700; font-size: 13px;
+      background: var(--yellow); border: var(--bd); box-shadow: var(--shadow-sm);
+      padding: 7px 16px; border-radius: 100px; margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-family: var(--disp); font-weight: 800;
+      font-size: clamp(36px, 5.4vw, 70px); line-height: .98; letter-spacing: -.035em;
+      margin-bottom: 26px;
+    }
+    .hero h1 em { font-style: normal; color: var(--purple); background: linear-gradient(transparent 70%, var(--yellow) 70%, var(--yellow) 88%, transparent 88%); -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .hero-lead { font-size: clamp(17px, 2vw, 20px); max-width: 560px; margin-bottom: 34px; color: #463f33; font-weight: 500; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    /* chat sticker */
+    .chat {
+      background: #fff; border: var(--bd); border-radius: 22px; box-shadow: var(--shadow-lg);
+      padding: 22px; transform: rotate(1.5deg);
+    }
+    .chat-tabs { display: flex; gap: 8px; margin-bottom: 18px; flex-wrap: wrap; }
+    .chat-tabs span { font-family: var(--disp); font-weight: 700; font-size: 13px; border: 2px solid var(--ink); border-radius: 100px; padding: 4px 12px; }
+    .chat-tabs span:nth-child(1) { background: var(--orange); color: #fff; }
+    .chat-tabs span:nth-child(2) { background: var(--green); color: #fff; }
+    .chat-tabs span:nth-child(3) { background: var(--cyan); color: #fff; }
+    .bubble { border: 2px solid var(--ink); border-radius: 14px; padding: 12px 14px; font-size: 14.5px; font-weight: 500; line-height: 1.5; }
+    .bubble.me { background: var(--bg); margin-left: 34px; border-bottom-right-radius: 4px; }
+    .bubble.ai { background: #EEEAFE; margin-right: 34px; margin-top: 12px; border-bottom-left-radius: 4px; }
+    .bubble.ai ol { padding-left: 18px; margin-top: 6px; }
+    .bubble.ai mark { background: var(--yellow); padding: 0 3px; }
+    .chat-note { margin-top: 14px; font-size: 13px; color: #5a5142; font-weight: 500; }
+
+    /* ── SECTION HEADERS ── */
+    .sec { padding: 92px 0; }
+    .sec-head { margin-bottom: 44px; max-width: 680px; }
+    .sec-kicker { display: inline-block; font-family: var(--disp); font-weight: 700; font-size: 13px; letter-spacing: .06em; text-transform: uppercase; background: var(--ink); color: var(--bg); padding: 5px 14px; border-radius: 100px; margin-bottom: 18px; }
+    .sec-head h2 { font-family: var(--disp); font-weight: 800; font-size: clamp(30px, 4.6vw, 52px); line-height: 1; letter-spacing: -.03em; }
+    .sec-head p { font-size: 18px; color: #463f33; margin-top: 16px; font-weight: 500; }
+
+    /* ── PARA QUIÉN ── */
+    .who { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .who-col { border: var(--bd); border-radius: 24px; padding: 32px; box-shadow: var(--shadow); }
+    .who-col.dir { background: var(--ink); color: var(--bg); }
+    .who-col.ana { background: #fff; }
+    .who-col h3 { font-family: var(--disp); font-weight: 800; font-size: 28px; letter-spacing: -.02em; margin-bottom: 8px; }
+    .who-col > p { font-size: 15.5px; opacity: .85; margin-bottom: 20px; font-weight: 500; }
+    .who-col ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .who-col li { font-size: 15px; font-weight: 500; padding-left: 26px; position: relative; }
+    .who-col li::before { content: ''; position: absolute; left: 0; top: 7px; width: 12px; height: 12px; border-radius: 3px; border: 2px solid currentColor; }
+    .who-col.dir li::before { background: var(--yellow); border-color: var(--yellow); }
+    .who-col.ana li::before { background: var(--purple); border-color: var(--ink); }
+
+    /* ── PROGRAMA ── */
+    .prog { background: var(--bg2); border-top: var(--bd); border-bottom: var(--bd); }
+    .steps { list-style: none; counter-reset: s; display: flex; flex-direction: column; }
+    .step { display: grid; grid-template-columns: 130px 1fr; gap: 28px; padding: 30px 0; border-top: 2px dashed #cfc5ae; }
+    .step:last-child { border-bottom: 2px dashed #cfc5ae; }
+    .step-n { font-family: var(--disp); font-weight: 800; font-size: 52px; line-height: .9; color: var(--purple); -webkit-text-stroke: 2px var(--ink); }
+    .step h3 { font-family: var(--disp); font-weight: 800; font-size: 24px; letter-spacing: -.02em; margin-bottom: 8px; }
+    .step p { font-size: 16px; color: #463f33; font-weight: 500; max-width: 720px; }
+    .step .dur { display: inline-block; margin-top: 10px; font-size: 13px; font-weight: 700; border: 1.5px solid var(--ink); border-radius: 6px; padding: 2px 8px; background: #fff; }
+
+    /* ── FORMATO ── */
+    .fmt { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; align-items: start; }
+    .fmt dl { display: grid; grid-template-columns: 170px 1fr; border: var(--bd); border-radius: 20px; overflow: hidden; background: #fff; box-shadow: var(--shadow); }
+    .fmt dt, .fmt dd { padding: 16px 20px; border-bottom: 2px solid #e4dccb; font-size: 15.5px; }
+    .fmt dt { font-family: var(--disp); font-weight: 700; background: var(--bg); border-right: 2px solid #e4dccb; }
+    .fmt dd { font-weight: 500; }
+    .fmt dt:nth-last-of-type(1), .fmt dd:nth-last-of-type(1) { border-bottom: 0; }
+    .tutor { background: var(--yellow); border: var(--bd); border-radius: 22px; padding: 28px; box-shadow: var(--shadow); transform: rotate(-1.2deg); }
+    .tutor h3 { font-family: var(--disp); font-weight: 800; font-size: 24px; margin-bottom: 4px; }
+    .tutor .role { font-weight: 700; font-size: 14px; margin-bottom: 14px; }
+    .tutor p { font-size: 15px; font-weight: 500; margin-bottom: 12px; }
+    .tutor a.more { font-family: var(--disp); font-weight: 700; font-size: 14px; border-bottom: 2px solid var(--ink); }
+
+    /* ── FAQ ── */
+    .faq { max-width: 820px; }
+    .faq details { border: var(--bd); border-radius: 16px; background: #fff; margin-bottom: 14px; box-shadow: var(--shadow-sm); }
+    .faq summary { cursor: pointer; list-style: none; padding: 18px 54px 18px 22px; font-family: var(--disp); font-weight: 700; font-size: 18px; position: relative; }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after { content: '+'; position: absolute; right: 22px; top: 50%; transform: translateY(-50%); font-size: 26px; line-height: 1; }
+    .faq details[open] summary::after { content: '−'; }
+    .faq details p { padding: 0 22px 20px; font-size: 15.5px; color: #463f33; font-weight: 500; }
+
+    /* ── COTIZAR ── */
+    .cta { padding: 20px 0 100px; }
+    .cta-box { background: var(--purple); color: #fff; border: var(--bd); border-radius: 30px; box-shadow: var(--shadow-lg); padding: 56px 44px; display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+    .cta-box h2 { font-family: var(--disp); font-weight: 800; font-size: clamp(30px, 4.4vw, 50px); line-height: 1; letter-spacing: -.03em; margin-bottom: 16px; }
+    .cta-box > div > p { font-size: 17px; font-weight: 500; opacity: .95; }
+    .quote { background: #fff; color: var(--ink); border: var(--bd); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 14px; }
+    .quote label { font-family: var(--disp); font-weight: 700; font-size: 14px; display: flex; flex-direction: column; gap: 6px; }
+    .quote input, .quote select { font: 500 16px var(--body); color: var(--ink); background: var(--bg); border: 2px solid var(--ink); border-radius: 10px; padding: 11px 12px; width: 100%; }
+    .quote input:focus, .quote select:focus { outline: 3px solid var(--yellow); outline-offset: 1px; }
+    .quote .btn { justify-content: center; background: #25D366; color: var(--ink); }
+
+    /* ── FOOTER ── */
+    footer { background: var(--bg2); border-top: var(--bd); padding: 48px 0 28px; }
+    .foot-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; padding-bottom: 28px; border-bottom: var(--bd); }
+    .foot-row ul { list-style: none; display: flex; flex-wrap: wrap; gap: 22px; }
+    .foot-row ul a { font-size: 14.5px; font-weight: 500; color: #463f33; }
+    .foot-row ul a:hover { color: var(--purple); }
+    .foot-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 22px; font-size: 13px; font-weight: 500; color: #5a5142; }
+
+    /* ── WhatsApp float ── */
+    .wa-float { position: fixed; right: 22px; bottom: 22px; z-index: 60; width: 62px; height: 62px; border-radius: 50%; background: #25D366; border: var(--bd); box-shadow: var(--shadow); display: grid; place-items: center; transition: transform .15s; }
+    .wa-float:hover { transform: translate(-2px,-2px) rotate(-6deg); box-shadow: 7px 7px 0 var(--ink); }
+
+    /* ── Reveal ── */
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity .6s cubic-bezier(.2,.7,.3,1), transform .6s cubic-bezier(.2,.7,.3,1); }
+    .reveal.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+
+    /* ── Responsive ── */
+    @media (max-width: 980px) {
+      .hero-grid, .fmt, .cta-box { grid-template-columns: minmax(0, 1fr); }
+      .who { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .wrap { padding: 0 16px; }
+      .nav-links { display: none; }
+      .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 72px; left: 0; right: 0; background: var(--bg); border-bottom: var(--bd); padding: 20px 16px; gap: 18px; }
+      .nav-toggle { display: block; }
+      .nav-cta .btn { padding: 11px 18px; }
+      .hero { padding: 52px 0 56px; }
+      .hero h1 { font-size: 33px; }
+      .sec { padding: 64px 0; }
+      .step { grid-template-columns: 1fr; gap: 6px; }
+      .step-n { font-size: 46px; }
+      .fmt dl { grid-template-columns: 1fr; }
+      .fmt dt { border-right: 0; border-bottom: 0; padding-bottom: 4px; }
+      .fmt dd { padding-top: 0; }
+      .who-col, .cta-box { padding: 26px 20px; }
+      .chat { transform: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ══════════ HEADER ══════════ -->
+  <header>
+    <div class="wrap nav-inner">
+      <a href="/" class="brand">
+        <svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="9" fill="#FF5C28"/>
+          <path d="M13 9v22M13 20l14-11M13 20l14 11" stroke="#15110C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="brand-txt">KAVY<small>Corp</small></div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#para-quien">Para quién</a>
+        <a href="#programa">Programa</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <div class="nav-cta">
+        <a href="#cotizar" class="btn btn-purple">Cotizar</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menú"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <!-- ══════════ HERO ══════════ -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">Virtual en vivo, desde Cali para toda Colombia</span>
+        <h1>Capacitación en <em>inteligencia artificial</em> para empresas</h1>
+        <p class="hero-lead">Enseñamos a equipos directivos y analistas a usar ChatGPT, Claude y Gemini en su trabajo diario: analizar información, preparar informes y resolver tareas repetidas, con ejemplos de su propia empresa.</p>
+        <div class="hero-actions">
+          <a href="#cotizar" class="btn btn-purple">Cotizar para mi equipo</a>
+          <a href="#programa" class="btn">Ver el programa</a>
+        </div>
+      </div>
+
+      <div class="chat" aria-label="Ejemplo de un ejercicio de la capacitación">
+        <div class="chat-tabs"><span>Claude</span><span>ChatGPT</span><span>Gemini</span></div>
+        <div class="bubble me">Te adjunto las ventas del trimestre por ciudad. Dime qué cambió frente al trimestre anterior y qué cifras no cuadran.</div>
+        <div class="bubble ai">
+          <ol>
+            <li>Cali subió 12 %, sobre todo en marzo.</li>
+            <li>Bogotá bajó 4 %.</li>
+            <li><mark>El total de abril no coincide</mark> con la suma de las ciudades: faltan $3,2 M.</li>
+          </ol>
+        </div>
+        <p class="chat-note">Ejercicio de la sesión 2 con datos de ejemplo: la herramienta responde rápido, y se aprende a revisar cada cifra antes de usarla.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ PARA QUIÉN ══════════ -->
+  <section class="sec" id="para-quien">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Para quién</span>
+        <h2>Un mismo programa, con ejemplos para cada cargo</h2>
+        <p>Directivos y analistas usan la IA para cosas distintas. Los ejercicios se separan según lo que hace cada grupo.</p>
+      </div>
+      <div class="who">
+        <div class="who-col dir reveal">
+          <h3>Equipo directivo</h3>
+          <p>Para decidir con la información a mano y delegar mejor.</p>
+          <ul>
+            <li>Resumir informes, contratos y actas largas en minutos</li>
+            <li>Preparar presentaciones y correos importantes</li>
+            <li>Definir qué información de la empresa se puede usar en estas herramientas y cuál no</li>
+            <li>Identificar qué procesos del área conviene apoyar con IA</li>
+          </ul>
+        </div>
+        <div class="who-col ana reveal">
+          <h3>Analistas</h3>
+          <p>Para el trabajo con datos, hojas de cálculo y reportes.</p>
+          <ul>
+            <li>Analizar hojas de Excel y Google Sheets pidiendo los resultados en lenguaje natural</li>
+            <li>Escribir fórmulas, tablas dinámicas y consultas con ayuda de la IA</li>
+            <li>Verificar las cifras que entrega la herramienta antes de reportarlas</li>
+            <li>Armar plantillas de instrucciones para los informes que se repiten cada semana</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ PROGRAMA ══════════ -->
+  <section class="sec prog" id="programa">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Programa</span>
+        <h2>4 sesiones de 2 horas</h2>
+        <p>Cada sesión es práctica: los participantes trabajan en su computador mientras avanzamos.</p>
+      </div>
+      <ol class="steps">
+        <li class="step reveal">
+          <div class="step-n">01</div>
+          <div>
+            <h3>ChatGPT, Claude y Gemini en el trabajo</h3>
+            <p>Para qué sirve cada herramienta y cuándo conviene una u otra. Cómo escribir las instrucciones para obtener respuestas útiles. Qué datos de la empresa no se deben subir y cómo configurar la privacidad de cada cuenta.</p>
+            <span class="dur">2 horas</span>
+          </div>
+        </li>
+        <li class="step reveal">
+          <div class="step-n">02</div>
+          <div>
+            <h3>Análisis de información</h3>
+            <p>Hojas de cálculo, informes y documentos largos. Pedir comparaciones, tendencias y gráficos, y comprobar que las cifras de la respuesta sean correctas.</p>
+            <span class="dur">2 horas</span>
+          </div>
+        </li>
+        <li class="step reveal">
+          <div class="step-n">03</div>
+          <div>
+            <h3>Productividad</h3>
+            <p>Correos, actas de reunión, presentaciones y tareas que se repiten. Plantillas de instrucciones que el equipo puede reutilizar.</p>
+            <span class="dur">2 horas</span>
+          </div>
+        </li>
+        <li class="step reveal">
+          <div class="step-n">04</div>
+          <div>
+            <h3>Taller con procesos de la empresa</h3>
+            <p>Cada participante trae una tarea real de su cargo y sale de la sesión con un procedimiento escrito para hacerla con IA.</p>
+            <span class="dur">2 horas</span>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ══════════ FORMATO ══════════ -->
+  <section class="sec" id="formato">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Cómo funciona</span>
+        <h2>Formato y entregables</h2>
+      </div>
+      <div class="fmt">
+        <dl class="reveal">
+          <dt>Modalidad</dt><dd>Virtual en vivo por Google Meet, Microsoft Teams o Zoom</dd>
+          <dt>Duración</dt><dd>8 horas: 4 sesiones de 2 horas, en las fechas que acuerde la empresa</dd>
+          <dt>Grupo</dt><dd>Hasta 30 personas por grupo; directivos y analistas pueden ir en grupos separados</dd>
+          <dt>Antes de iniciar</dt><dd>Una llamada para conocer las tareas del equipo y preparar los ejemplos</dd>
+          <dt>Entregables</dt><dd>Grabación de cada sesión, guía en PDF con las plantillas de instrucciones y certificado de asistencia emitido por KAVY CORP</dd>
+          <dt>Herramientas</dt><dd>Funciona con las versiones gratuitas; si la empresa paga alguna, trabajamos sobre esa</dd>
+          <dt>Tarifa</dt><dd>Valor por grupo según el número de personas</dd>
+        </dl>
+        <aside class="tutor reveal" id="capacitador">
+          <h3>Diego Burbano</h3>
+          <div class="role">Cofundador de KAVY CORP · Desarrollador de software con IA</div>
+          <p>Desarrolla herramientas con inteligencia artificial para empresas, como la lectura automática de remisiones y documentos en una bodega y la verificación de comprobantes de pago.</p>
+          <p>Terminó CS50 AI de la Universidad de Harvard y se está certificando en AWS.</p>
+          <a class="more" href="/diego/">Ver su perfil</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ PREGUNTAS ══════════ -->
+  <section class="sec" id="preguntas" style="padding-top: 0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-kicker">Preguntas</span>
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>¿Cuánto cuesta la capacitación en IA para empresas?</summary>
+          <p>Se cobra una tarifa por grupo según el número de personas, no por persona. Escríbanos por WhatsApp con el tamaño del grupo y le enviamos la cotización.</p>
+        </details>
+        <details>
+          <summary>¿Hay que pagar ChatGPT, Claude o Gemini para tomarla?</summary>
+          <p>No. Las sesiones funcionan con las versiones gratuitas. Si la empresa ya paga alguna, trabajamos sobre esa.</p>
+        </details>
+        <details>
+          <summary>¿Qué pasa con la información confidencial de la empresa?</summary>
+          <p>La primera sesión cubre qué datos no se deben subir a estas herramientas y cómo configurarlas para que no usen las conversaciones para entrenar. En los ejercicios se usan datos de ejemplo o anonimizados.</p>
+        </details>
+        <details>
+          <summary>¿Entregan certificado?</summary>
+          <p>Sí. Cada participante que asiste a las sesiones recibe un certificado de asistencia emitido por KAVY CORP.</p>
+        </details>
+        <details>
+          <summary>¿Es presencial o virtual?</summary>
+          <p>Es virtual en vivo por Google Meet, Microsoft Teams o Zoom, para empresas de cualquier ciudad de Colombia.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ COTIZAR ══════════ -->
+  <section class="cta" id="cotizar">
+    <div class="wrap">
+      <div class="cta-box reveal">
+        <div>
+          <h2>Cotice la capacitación para su equipo</h2>
+          <p>Déjenos el nombre de la empresa y cuántas personas tomarían la capacitación. El formulario abre WhatsApp con el mensaje listo para enviar.</p>
+        </div>
+        <form class="quote" id="quote">
+          <label>Su nombre
+            <input name="nombre" autocomplete="name" required />
+          </label>
+          <label>Empresa
+            <input name="empresa" autocomplete="organization" required />
+          </label>
+          <label>Número de personas
+            <select name="personas">
+              <option>Hasta 10</option>
+              <option>11 a 20</option>
+              <option>21 a 30</option>
+              <option>Más de 30</option>
+            </select>
+          </label>
+          <label>Quiénes la tomarían
+            <select name="cargos">
+              <option>Directivos y analistas</option>
+              <option>Solo directivos</option>
+              <option>Solo analistas</option>
+              <option>Otro equipo</option>
+            </select>
+          </label>
+          <button class="btn" type="submit">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer>
+    <div class="wrap">
+      <div class="foot-row">
+        <a href="/" class="brand-txt">KAVY<small>Corp</small></a>
+        <ul>
+          <li><a href="/">Inicio</a></li>
+          <li><a href="/logistics/">KAVY Logistics</a></li>
+          <li><a href="/crm/">KAVY CRM</a></li>
+          <li><a href="/check/">KAVY Check</a></li>
+          <li><a href="/diego/">Diego Burbano</a></li>
+          <li><a href="https://wa.me/573005768886" target="_blank" rel="noopener">WhatsApp +57 300 576 8886</a></li>
+        </ul>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span id="year"></span> KAVY CORP. Cali, Colombia.</span>
+        <span>Capacitación en inteligencia artificial para empresas</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/573005768886?text=Hola%20KAVY%20CORP%2C%20quiero%20informaci%C3%B3n%20sobre%20la%20capacitaci%C3%B3n%20en%20IA%20para%20empresas" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zM6.597 20.13c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.489-.917z"/></svg>
+  </a>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.getElementById('navToggle'), links = document.getElementById('navLinks');
+    toggle.addEventListener('click', () => links.classList.toggle('open'));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // el formulario no tiene backend: arma el mensaje y abre WhatsApp
+    document.getElementById('quote').addEventListener('submit', e => {
+      e.preventDefault();
+      const f = new FormData(e.target);
+      const msg = `Hola KAVY CORP, quiero cotizar la capacitación en IA para empresas.\n` +
+        `Nombre: ${f.get('nombre')}\nEmpresa: ${f.get('empresa')}\n` +
+        `Personas: ${f.get('personas')}\nQuiénes: ${f.get('cargos')}`;
+      window.open('https://wa.me/573005768886?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>

@@ -5,23 +5,26 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bólido, el proyecto de Diego Burbano | IA hecha en Cali para analizar meteoritos | Hackathon de Meta</title>
   <meta name="description" content="Bólido es el proyecto de Diego Burbano, ingeniero colombiano de Cali: una IA que mira videos de una bola de fuego y calcula de dónde vino un meteorito. Compite en la hackathon global de Meta." />
-  <meta name="theme-color" content="#07111F" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="color-scheme" content="light" />
   <link rel="canonical" href="https://www.kavycorp.com/bolido/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Bólido: la IA hecha en Cali que calcula de dónde vino una bola de fuego" />
-  <meta property="og:description" content="El proyecto de Diego Burbano en la hackathon global de Meta. Así puedes apoyarlo en X." />
+  <meta property="og:title" content="Diego Burbano construyó en Cali una IA que calcula de dónde vino una bola de fuego" />
+  <meta property="og:description" content="Su proyecto compite en la hackathon global de Meta. Así puedes apoyarlo en X." />
   <meta property="og:url" content="https://www.kavycorp.com/bolido/" />
   <meta property="og:locale" content="es_CO" />
-  <meta property="og:image" content="https://www.kavycorp.com/bolido/og.jpg" />
+  <meta property="og:image" content="https://www.kavycorp.com/bolido/og-2.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2307111F'/%3E%3Cpath d='M6 25 24 9' stroke='%236CB4FF' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='9' r='4' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231650C4'/%3E%3Cpath d='M7 25 23 9' stroke='%23A6CFF8' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='23' cy='9' r='4' fill='%23fff'/%3E%3C/svg%3E" />
 
+  <link rel="preload" as="image" href="/bolido/cielo.webp" />
+  <link rel="preload" as="image" href="/bolido/diego.webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <script type="application/ld+json">
   {
@@ -44,118 +47,272 @@
 
   <style>
     :root {
-      --bg: #07111F;
-      --panel: #0F1E33;
-      --line: #2B4262;
-      --ink: #F1F6FD;
-      --muted: #B4C2D6;
-      --blue: #6CB4FF;
+      --azul: #1650C4;
+      --noche: #0E2A63;
+      --suave: #4A6797;
+      --cielo: #EEF5FF;
+      --linea: #D5E3F7;
     }
     * { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
     body {
       margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font: 400 17px/1.55 "Space Grotesk", system-ui, sans-serif;
+      background: #fff;
+      color: var(--noche);
+      font: 400 17px/1.6 "Plus Jakarta Sans", system-ui, sans-serif;
     }
-    main, footer { width: 100%; max-width: 640px; margin: 0 auto; padding: 0 16px; }
-    a { color: var(--blue); }
-    a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
-
-    header { padding: 40px 0 26px; }
-    .por { margin: 0 0 12px; color: var(--muted); }
-    h1 {
-      margin: 0;
-      font: 800 clamp(31px, 8.4vw, 46px)/1.08 "Syne", system-ui, sans-serif;
-      overflow-wrap: break-word;
-    }
-    h2 { margin: 0 0 10px; font: 700 23px/1.2 "Syne", system-ui, sans-serif; }
+    a { color: var(--azul); }
+    a:focus-visible { outline: 3px solid var(--azul); outline-offset: 3px; border-radius: 4px; }
     p { margin: 0 0 14px; }
 
-    .apoyo {
-      margin: 0 0 34px;
-      padding: 20px;
-      background: var(--panel);
-      border: 2px solid var(--blue);
-      border-radius: 6px;
+    /* Primera pantalla */
+    .hero { position: relative; overflow: hidden; }
+    .cielo {
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 470px;
+      background: url("/bolido/cielo.webp") 60% 14% / 150% auto no-repeat;
+      -webkit-mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
+      mask-image: linear-gradient(180deg, #000 62%, transparent 100%);
     }
-    .btn {
+    .hero-in { position: relative; max-width: 1120px; margin: 0 auto; padding: 0 16px 24px; }
+    .marca {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 0 0;
+      color: var(--noche);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .marca strong { display: flex; align-items: center; gap: 7px; font-size: 19px; font-weight: 800; color: var(--azul); }
+    .marca svg { width: 20px; height: 20px; }
+    .marca span { text-align: right; line-height: 1.25; }
+
+    .escena { position: relative; height: 322px; margin: 0 -16px; }
+    .fantasma {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 2px;
+      margin: 0;
+      text-align: center;
+      font-size: 17.6vw;
+      font-weight: 800;
+      line-height: 1;
+      letter-spacing: -.03em;
+      color: rgba(255,255,255,.8);
+      text-shadow: 0 0 .22em rgba(22,80,196,.28);
+      white-space: nowrap;
+      user-select: none;
+    }
+    .diego {
+      position: absolute;
+      left: -30px;
+      bottom: 0;
+      width: 280px;
+      height: 280px;
+      -webkit-mask-image: linear-gradient(180deg, #000 70%, transparent 98%), linear-gradient(90deg, transparent 0, #000 12%, #000 80%, transparent 99%);
+      -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(180deg, #000 70%, transparent 98%), linear-gradient(90deg, transparent 0, #000 12%, #000 80%, transparent 99%);
+      mask-composite: intersect;
+    }
+    .post {
+      position: absolute;
+      right: 12px;
+      top: 92px;
+      width: 186px;
+      padding: 12px;
+      background: #fff;
+      color: #0F1419;
+      border-radius: 16px;
+      box-shadow: 0 16px 40px rgba(22,80,196,.24), 0 2px 6px rgba(14,42,99,.08);
+      font-size: 13.5px;
+      line-height: 1.34;
+    }
+    .post-top { position: relative; display: flex; align-items: center; gap: 7px; margin-bottom: 8px; }
+    .post-top img { width: 30px; height: 30px; border-radius: 50%; flex: none; }
+    .post-who { min-width: 0; line-height: 1.18; font-size: 11px; white-space: nowrap; }
+    .post-who strong { display: block; font-size: 12.5px; font-weight: 700; }
+    .post-who span { color: #536471; }
+    .post-x { position: absolute; top: -1px; right: -1px; width: 13px; height: 13px; fill: #0F1419; }
+    .post-txt { display: block; color: inherit; text-decoration: none; font-weight: 500; }
+    .post small { display: block; margin-top: 6px; color: #536471; font-size: 11px; line-height: 1.3; }
+    .post-acc { display: flex; justify-content: space-between; margin: 4px -8px -8px; }
+    .post-acc a { display: flex; align-items: center; justify-content: center; width: 44px; height: 40px; border-radius: 50%; }
+    .post-acc svg { width: 18px; height: 18px; fill: none; stroke: #536471; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+    .post-acc a:hover svg, .post-acc a:focus-visible svg { stroke: var(--azul); }
+
+    .pastilla {
+      display: inline-block;
+      position: relative;
+      margin: -2px 0 12px;
+      padding: 5px 14px;
+      background: #fff;
+      color: var(--azul);
+      border-radius: 999px;
+      box-shadow: 0 3px 14px rgba(22,80,196,.16);
+      font-size: 13.5px;
+      font-weight: 700;
+    }
+    .kicker { margin: 0; color: var(--noche); font-size: 17px; font-weight: 500; }
+    h1 {
+      margin: 2px 0 8px;
+      color: var(--azul);
+      font-size: clamp(38px, 11.4vw, 72px);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -.025em;
+    }
+    .linea { margin: 0 0 18px; max-width: 30em; color: var(--suave); font-size: 18px; line-height: 1.42; }
+
+    .like {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 58px;
+      padding: 12px 22px;
+      background: var(--azul);
+      color: #fff;
+      border-radius: 999px;
+      box-shadow: 0 12px 26px rgba(22,80,196,.34);
+      font-size: 19px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+    .like svg { width: 21px; height: 21px; fill: #fff; }
+    .like:hover { transform: translateY(-2px); box-shadow: 0 16px 30px rgba(22,80,196,.4); }
+    .like:active { transform: translateY(0); }
+    .otros { margin: 14px 0 0; color: var(--suave); font-size: 15.5px; }
+    .otros a { font-weight: 600; }
+    .credito { margin: 8px 0 0; color: var(--suave); font-size: 12.5px; }
+
+    /* Resto de la página */
+    main, footer { width: 100%; max-width: 660px; margin: 0 auto; padding: 0 16px; }
+    section { margin-top: 38px; }
+    h2 { margin: 0 0 10px; color: var(--azul); font-size: 26px; font-weight: 800; line-height: 1.2; letter-spacing: -.015em; }
+    .nota { color: var(--suave); font-size: 15px; }
+    .sin-x { padding: 20px; background: var(--cielo); border-radius: 18px; }
+    .sin-x p { margin-bottom: 12px; }
+    .wa {
       display: flex;
       align-items: center;
       justify-content: center;
       min-height: 52px;
-      padding: 12px 16px;
-      border: 2px solid var(--ink);
-      border-radius: 6px;
+      padding: 10px 18px;
+      background: #fff;
+      color: var(--azul);
+      border: 1.5px solid var(--azul);
+      border-radius: 999px;
       font-weight: 700;
-      text-align: center;
       text-decoration: none;
     }
-    .btn-main {
-      margin: 16px 0 12px;
-      background: var(--blue);
-      color: #04101E;
-      font-size: 19px;
-      box-shadow: 4px 4px 0 var(--ink);
-    }
-    .btn-main:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
-    .btn-sec { color: var(--ink); background: transparent; border-color: var(--line); }
-    .btn-sec:hover, .btn-sec:focus-visible { border-color: var(--blue); }
-    .tres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
-    .tres .btn { padding: 10px 4px; font-size: 15px; }
-    .nota { margin: 0; color: var(--muted); font-size: 15px; }
-    .sin-x { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
-    .sin-x p { margin-bottom: 10px; }
-
-    section { margin-bottom: 34px; }
-    figure { margin: 18px 0 0; }
-    img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
-    figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.45; }
-
+    .wa:hover { background: var(--azul); color: #fff; }
+    video { display: block; width: 100%; height: auto; border-radius: 18px; background: #081426; box-shadow: 0 16px 40px rgba(14,42,99,.2); }
+    .pie { margin: 12px 0 18px; color: var(--suave); font-size: 14px; line-height: 1.5; }
     .enlaces { margin: 0; padding: 0; list-style: none; }
-    .enlaces li { border-top: 1px solid var(--line); }
-    .enlaces li:last-child { border-bottom: 1px solid var(--line); }
-    .enlaces a { display: block; padding: 13px 0; font-weight: 500; }
-    .mencion { margin-top: 14px; }
+    .enlaces li { border-top: 1px solid var(--linea); }
+    .enlaces li:last-child { border-bottom: 1px solid var(--linea); }
+    .enlaces a { display: block; padding: 14px 0; font-weight: 600; text-decoration: none; }
+    .enlaces a:hover { text-decoration: underline; }
+    .mencion { margin-top: 16px; }
+    footer { padding-top: 34px; padding-bottom: 38px; color: var(--suave); font-size: 15px; }
+    footer p { margin-bottom: 6px; }
+    footer a { margin-right: 14px; font-weight: 600; }
 
-    footer { padding-top: 6px; padding-bottom: 34px; color: var(--muted); font-size: 15px; }
-    footer a { margin-right: 14px; }
-    @media (prefers-reduced-motion: reduce) { .btn-main:active { transform: none; } }
+    @media (min-width: 880px) {
+      .cielo { inset: 0; height: auto; background-position: right 12%; background-size: 900px auto; }
+      .hero-in { padding: 0 24px 40px; display: grid; grid-template-columns: minmax(0, 1fr) 500px; column-gap: 28px; }
+      .marca { grid-column: 1 / -1; padding-top: 24px; font-size: 15px; }
+      .escena { grid-column: 2; grid-row: 2 / span 2; height: 510px; margin: 0; }
+      .fantasma { font-size: 132px; top: 8px; left: -130px; right: -40px; }
+      .diego { left: -46px; width: 450px; height: 450px; }
+      .post { right: -20px; top: 190px; width: 232px; font-size: 15px; padding: 14px; }
+      .post-who { font-size: 12.5px; }
+      .post-who strong { font-size: 14px; }
+      .post-top img { width: 36px; height: 36px; }
+      .post small { font-size: 12px; }
+      .texto { grid-column: 1; grid-row: 2; align-self: end; padding-top: 70px; }
+      .accion { grid-column: 1; grid-row: 3; max-width: 430px; }
+      .pastilla { margin-top: 0; }
+      .kicker { font-size: 20px; }
+      .linea { font-size: 20px; }
+    }
+    @media (max-width: 378px) {
+      .escena { height: 262px; }
+      .diego { width: 238px; height: 238px; left: -34px; }
+      .post { right: 8px; top: 72px; width: 164px; padding: 10px; font-size: 12px; }
+      .post-who { font-size: 10px; }
+      .post-who strong { font-size: 11.5px; }
+      .post-top img { width: 26px; height: 26px; }
+      .marca span { font-size: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .like { transition: none; } .like:hover { transform: none; } }
   </style>
 </head>
 <body>
-  <main>
-    <header>
-      <p class="por">Por Diego Burbano, ingeniero colombiano</p>
-      <h1>Bólido: la IA hecha en Cali que calcula de dónde vino una bola de fuego</h1>
-    </header>
-
-    <section class="apoyo" aria-labelledby="apoyar">
-      <h2 id="apoyar">Cómo apoyarlo</h2>
-      <p>El proyecto compite en la hackathon global de Meta. Uno de sus premios es para el post con más interacciones, y solo cuenta lo que pase en X hasta el domingo 8 de noviembre. En esta página no se suma nada.</p>
-      <a class="btn btn-main" href="https://x.com/diegoburbano_ai/status/2118026054111494458" target="_blank" rel="noopener">Abrir el post en X</a>
-      <div class="tres">
-        <a class="btn btn-sec" href="https://x.com/intent/like?tweet_id=2118026054111494458" target="_blank" rel="noopener">Dar like</a>
-        <a class="btn btn-sec" href="https://x.com/intent/retweet?tweet_id=2118026054111494458" target="_blank" rel="noopener">Repostear</a>
-        <a class="btn btn-sec" href="https://x.com/intent/post?in_reply_to=2118026054111494458" target="_blank" rel="noopener">Comentar</a>
+  <header class="hero">
+    <div class="cielo" aria-hidden="true"></div>
+    <div class="hero-in">
+      <div class="marca">
+        <strong><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21 16 8" stroke="#1650C4" stroke-width="4" stroke-linecap="round" fill="none"/><circle cx="17.500" cy="6.500" r="4" fill="#1650C4"/></svg>Bólido</strong>
+        <span>Hackathon global de Meta</span>
       </div>
-      <p class="nota">Necesitas tener la sesión iniciada en X.</p>
+
+      <div class="escena">
+        <p class="fantasma" aria-hidden="true">COLOMBIA</p>
+        <img class="diego" src="/bolido/diego.webp" width="640" height="640" alt="Foto de Diego Burbano, sonriendo, con camisa polo azul oscuro." />
+        <div class="post">
+          <div class="post-top">
+            <img src="/bolido/avatar.jpg" width="96" height="96" alt="" />
+            <div class="post-who"><strong>Diego Burbano</strong><span>@diegoburbano_ai</span></div>
+            <svg class="post-x" viewBox="0 0 24 24" role="img" aria-label="X"><path d="M18.2 2.3h3.3l-7.2 8.2 8.5 11.2h-6.7l-5.2-6.8-6 6.8H1.6l7.7-8.8L1.2 2.3H8l4.7 6.2 5.5-6.2zm-1.2 17.4h1.8L7.1 4.2H5.1l11.9 15.5z"/></svg>
+          </div>
+          <a class="post-txt" href="https://x.com/diegoburbano_ai/status/2118026054111494458" target="_blank" rel="noopener">Probado con Cheliábinsk 2013: a menos de 3° de la trayectoria publicada.</a>
+          <small>Traducido del post en inglés</small>
+          <div class="post-acc">
+            <a href="https://x.com/intent/post?in_reply_to=2118026054111494458" target="_blank" rel="noopener" aria-label="Comentar en X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.500C4 7.400 7.400 4.500 12 4.500s8 2.900 8 7c0 4-3.400 7-8 7h-1l-4 3v-4C5.200 16.300 4 14.100 4 11.500z"/></svg></a>
+            <a href="https://x.com/intent/retweet?tweet_id=2118026054111494458" target="_blank" rel="noopener" aria-label="Repostear en X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 19V8m0 0L3.500 11.500M7 8l3.500 3.500M17 5v11m0 0l3.500-3.500M17 16l-3.500-3.500"/></svg></a>
+            <a href="https://x.com/intent/like?tweet_id=2118026054111494458" target="_blank" rel="noopener" aria-label="Dar like en X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.500-4.600-7.500-10A4.300 4.300 0 0 1 12 7.300 4.300 4.300 0 0 1 19.500 10c0 5.400-7.500 10-7.500 10z"/></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="texto">
+        <span class="pastilla">Hecho en Cali, Colombia</span>
+        <p class="kicker">¿Meteorito o satélite que cae?</p>
+        <h1>Diego Burbano</h1>
+        <p class="linea">Construí una IA que mira videos de una bola de fuego y calcula de dónde vino.</p>
+      </div>
+
+      <div class="accion">
+        <a class="like" href="https://x.com/intent/like?tweet_id=2118026054111494458" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8.500-5.200-8.500-11.300A4.900 4.900 0 0 1 12 6.700a4.900 4.900 0 0 1 8.500 3C20.500 15.800 12 21 12 21z"/></svg>Dale like en X</a>
+        <p class="otros">También puedes <a href="https://x.com/intent/retweet?tweet_id=2118026054111494458" target="_blank" rel="noopener">repostear</a>, <a href="https://x.com/intent/post?in_reply_to=2118026054111494458" target="_blank" rel="noopener">comentar</a> o <a href="https://x.com/diegoburbano_ai/status/2118026054111494458" target="_blank" rel="noopener">ver el post</a>.</p>
+        <p class="credito">Fondo: ilustración hecha con IA.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section aria-labelledby="por-que">
+      <h2 id="por-que">Por qué en X</h2>
+      <p>El proyecto compite en la hackathon global de Meta. Uno de sus premios es para el post con más interacciones, y solo cuenta lo que pase en X hasta el domingo 8 de noviembre. En esta página no se suma nada.</p>
+      <p class="nota">Si Instagram o TikTok te abren X sin tu sesión, abre esta página en el navegador de tu celular o entra desde la app de X.</p>
       <div class="sin-x">
         <p><strong>¿No tienes X?</strong> Compártelo con alguien que sí tenga.</p>
-        <a class="btn btn-sec" href="https://wa.me/?text=Mira%20este%20proyecto%20de%20Diego%20Burbano%2C%20hecho%20en%20Cali%3A%20una%20IA%20que%20calcula%20de%20d%C3%B3nde%20vino%20una%20bola%20de%20fuego.%20Si%20tienes%20X%2C%20puedes%20apoyarlo%20aqu%C3%AD%3A%20https%3A%2F%2Fwww.kavycorp.com%2Fbolido%2F" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+        <a class="wa" href="https://wa.me/?text=Mira%20este%20proyecto%20de%20Diego%20Burbano%2C%20hecho%20en%20Cali%3A%20una%20IA%20que%20calcula%20de%20d%C3%B3nde%20vino%20una%20bola%20de%20fuego.%20Si%20tienes%20X%2C%20puedes%20apoyarlo%20aqu%C3%AD%3A%20https%3A%2F%2Fwww.kavycorp.com%2Fbolido%2F" target="_blank" rel="noopener">Enviar por WhatsApp</a>
       </div>
     </section>
 
-    <section aria-labelledby="que-es">
-      <h2 id="que-es">Qué es</h2>
+    <section aria-labelledby="que-hace">
+      <h2 id="que-hace">Qué hace Bólido</h2>
+      <video src="/bolido/replay.mp4" poster="/bolido/replay-poster.jpg" width="960" height="540" autoplay muted loop playsinline preload="metadata" aria-label="Animación sobre un mapa oscuro: un punto blanco recorre la trayectoria calculada de Cheliábinsk, de 89 a 11 kilómetros de altura, junto a la línea naranja punteada de la solución publicada."></video>
+      <p class="pie">Cheliábinsk: en blanco, la trayectoria que calculó Bólido; en naranja punteado, la publicada. Mapa: OpenFreeMap, OpenMapTiles y OpenStreetMap.</p>
       <p>Cuando una bola de fuego cruza el cielo, la gente la graba. Bólido es un agente de IA, construido con Muse Spark y SAM 3.1 de Meta, que toma esos videos y calcula la trayectoria, la velocidad y si fue un meteorito, un satélite que cayó o si no hay evidencia suficiente para decirlo.</p>
-      <p>Lo probé con el meteorito de Cheliábinsk, Rusia, de 2013: el rumbo quedó a menos de 3° del publicado. Esa prueba fue de día y con cámaras quietas, que es lo que necesita hoy.</p>
-      <p>También lo apunté a la bola de fuego verde que se vio en Colombia el 30 de julio de 2025, que todavía no tiene una trayectoria publicada.</p>
-      <figure>
-        <img src="/bolido/trayectoria.jpg" width="1200" height="676" loading="lazy" alt="Mapa oscuro de la región de Cheliábinsk con dos líneas casi paralelas: en blanco, la trayectoria calculada por Bólido de 89 a 11 kilómetros de altura; en naranja punteado, la solución publicada." />
-        <figcaption>Cheliábinsk: en blanco, la trayectoria que calculó Bólido; en naranja punteado, la publicada. Mapa: OpenFreeMap, OpenMapTiles y OpenStreetMap.</figcaption>
-      </figure>
+      <p>Lo probé con el meteorito de Cheliábinsk, Rusia, de 2013. Esa prueba fue de día y con cámaras quietas, que es lo que necesita hoy. También lo apunté a la bola de fuego verde que se vio en Colombia el 30 de julio de 2025, que todavía no tiene una trayectoria publicada.</p>
     </section>
 
     <section aria-labelledby="ver-mas">
@@ -165,12 +322,12 @@
         <li><a href="https://sadiadvertising-ship-it.github.io/testigos-del-bolido/" target="_blank" rel="noopener">Visor 3D de las trayectorias</a></li>
         <li><a href="https://github.com/sadiadvertising-ship-it/testigos-del-bolido" target="_blank" rel="noopener">Código abierto en GitHub</a></li>
       </ul>
-      <p class="nota mencion">START, un podcast que entrevista a fundadores de IA, <a href="https://x.com/thestartpod/status/2118436941855068200" target="_blank" rel="noopener">citó el proyecto en X</a>.</p>
+      <p class="nota mencion">START, un podcast presentado por Fondo, lo destacó en <a href="https://x.com/thestartpod/status/2118436941855068200" target="_blank" rel="noopener">X</a> y en <a href="https://www.linkedin.com/company/start/" target="_blank" rel="noopener">LinkedIn</a>.</p>
     </section>
   </main>
 
   <footer>
-    <p>Diego Burbano · Cali, Colombia</p>
+    <p>Diego Burbano, de Cali, Colombia</p>
     <a href="/diego/">Sobre Diego</a>
     <a href="/">KAVY CORP</a>
   </footer>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bólido, el proyecto de Diego Burbano | IA hecha en Cali para analizar meteoritos | Hackathon de Meta</title>
+  <meta name="description" content="Bólido es el proyecto de Diego Burbano, ingeniero colombiano de Cali: una IA que mira videos de una bola de fuego y calcula de dónde vino un meteorito. Compite en la hackathon global de Meta." />
+  <meta name="theme-color" content="#07111F" />
+  <link rel="canonical" href="https://www.kavycorp.com/bolido/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Bólido: la IA hecha en Cali que calcula de dónde vino una bola de fuego" />
+  <meta property="og:description" content="El proyecto de Diego Burbano en la hackathon global de Meta. Así puedes apoyarlo en X." />
+  <meta property="og:url" content="https://www.kavycorp.com/bolido/" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:image" content="https://www.kavycorp.com/bolido/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2307111F'/%3E%3Cpath d='M6 25 24 9' stroke='%236CB4FF' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='24' cy='9' r='4' fill='%23fff'/%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Bólido, el proyecto de Diego Burbano",
+    "url": "https://www.kavycorp.com/bolido/",
+    "inLanguage": "es-CO",
+    "author": {
+      "@type": "Person",
+      "name": "Diego Burbano",
+      "url": "https://www.kavycorp.com/diego/",
+      "sameAs": [
+        "https://x.com/diegoburbano_ai",
+        "https://www.linkedin.com/in/diegoburbano-ai"
+      ]
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #07111F;
+      --panel: #0F1E33;
+      --line: #2B4262;
+      --ink: #F1F6FD;
+      --muted: #B4C2D6;
+      --blue: #6CB4FF;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 400 17px/1.55 "Space Grotesk", system-ui, sans-serif;
+    }
+    main, footer { width: 100%; max-width: 640px; margin: 0 auto; padding: 0 16px; }
+    a { color: var(--blue); }
+    a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+
+    header { padding: 40px 0 26px; }
+    .por { margin: 0 0 12px; color: var(--muted); }
+    h1 {
+      margin: 0;
+      font: 800 clamp(31px, 8.4vw, 46px)/1.08 "Syne", system-ui, sans-serif;
+      overflow-wrap: break-word;
+    }
+    h2 { margin: 0 0 10px; font: 700 23px/1.2 "Syne", system-ui, sans-serif; }
+    p { margin: 0 0 14px; }
+
+    .apoyo {
+      margin: 0 0 34px;
+      padding: 20px;
+      background: var(--panel);
+      border: 2px solid var(--blue);
+      border-radius: 6px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 52px;
+      padding: 12px 16px;
+      border: 2px solid var(--ink);
+      border-radius: 6px;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+    }
+    .btn-main {
+      margin: 16px 0 12px;
+      background: var(--blue);
+      color: #04101E;
+      font-size: 19px;
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+    .btn-main:active { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--ink); }
+    .btn-sec { color: var(--ink); background: transparent; border-color: var(--line); }
+    .btn-sec:hover, .btn-sec:focus-visible { border-color: var(--blue); }
+    .tres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-bottom: 12px; }
+    .tres .btn { padding: 10px 4px; font-size: 15px; }
+    .nota { margin: 0; color: var(--muted); font-size: 15px; }
+    .sin-x { margin-top: 20px; padding-top: 18px; border-top: 1px solid var(--line); }
+    .sin-x p { margin-bottom: 10px; }
+
+    section { margin-bottom: 34px; }
+    figure { margin: 18px 0 0; }
+    img { display: block; width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--line); }
+    figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; line-height: 1.45; }
+
+    .enlaces { margin: 0; padding: 0; list-style: none; }
+    .enlaces li { border-top: 1px solid var(--line); }
+    .enlaces li:last-child { border-bottom: 1px solid var(--line); }
+    .enlaces a { display: block; padding: 13px 0; font-weight: 500; }
+    .mencion { margin-top: 14px; }
+
+    footer { padding-top: 6px; padding-bottom: 34px; color: var(--muted); font-size: 15px; }
+    footer a { margin-right: 14px; }
+    @media (prefers-reduced-motion: reduce) { .btn-main:active { transform: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="por">Por Diego Burbano, ingeniero colombiano</p>
+      <h1>Bólido: la IA hecha en Cali que calcula de dónde vino una bola de fuego</h1>
+    </header>
+
+    <section class="apoyo" aria-labelledby="apoyar">
+      <h2 id="apoyar">Cómo apoyarlo</h2>
+      <p>El proyecto compite en la hackathon global de Meta. Uno de sus premios es para el post con más interacciones, y solo cuenta lo que pase en X hasta el domingo 8 de noviembre. En esta página no se suma nada.</p>
+      <a class="btn btn-main" href="https://x.com/diegoburbano_ai/status/2118026054111494458" target="_blank" rel="noopener">Abrir el post en X</a>
+      <div class="tres">
+        <a class="btn btn-sec" href="https://x.com/intent/like?tweet_id=2118026054111494458" target="_blank" rel="noopener">Dar like</a>
+        <a class="btn btn-sec" href="https://x.com/intent/retweet?tweet_id=2118026054111494458" target="_blank" rel="noopener">Repostear</a>
+        <a class="btn btn-sec" href="https://x.com/intent/post?in_reply_to=2118026054111494458" target="_blank" rel="noopener">Comentar</a>
+      </div>
+      <p class="nota">Necesitas tener la sesión iniciada en X.</p>
+      <div class="sin-x">
+        <p><strong>¿No tienes X?</strong> Compártelo con alguien que sí tenga.</p>
+        <a class="btn btn-sec" href="https://wa.me/?text=Mira%20este%20proyecto%20de%20Diego%20Burbano%2C%20hecho%20en%20Cali%3A%20una%20IA%20que%20calcula%20de%20d%C3%B3nde%20vino%20una%20bola%20de%20fuego.%20Si%20tienes%20X%2C%20puedes%20apoyarlo%20aqu%C3%AD%3A%20https%3A%2F%2Fwww.kavycorp.com%2Fbolido%2F" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      </div>
+    </section>
+
+    <section aria-labelledby="que-es">
+      <h2 id="que-es">Qué es</h2>
+      <p>Cuando una bola de fuego cruza el cielo, la gente la graba. Bólido es un agente de IA, construido con Muse Spark y SAM 3.1 de Meta, que toma esos videos y calcula la trayectoria, la velocidad y si fue un meteorito, un satélite que cayó o si no hay evidencia suficiente para decirlo.</p>
+      <p>Lo probé con el meteorito de Cheliábinsk, Rusia, de 2013: el rumbo quedó a menos de 3° del publicado. Esa prueba fue de día y con cámaras quietas, que es lo que necesita hoy.</p>
+      <p>También lo apunté a la bola de fuego verde que se vio en Colombia el 30 de julio de 2025, que todavía no tiene una trayectoria publicada.</p>
+      <figure>
+        <img src="/bolido/trayectoria.jpg" width="1200" height="676" loading="lazy" alt="Mapa oscuro de la región de Cheliábinsk con dos líneas casi paralelas: en blanco, la trayectoria calculada por Bólido de 89 a 11 kilómetros de altura; en naranja punteado, la solución publicada." />
+        <figcaption>Cheliábinsk: en blanco, la trayectoria que calculó Bólido; en naranja punteado, la publicada. Mapa: OpenFreeMap, OpenMapTiles y OpenStreetMap.</figcaption>
+      </figure>
+    </section>
+
+    <section aria-labelledby="ver-mas">
+      <h2 id="ver-mas">Míralo por tu cuenta</h2>
+      <ul class="enlaces">
+        <li><a href="https://youtu.be/91Ihkg83OAw" target="_blank" rel="noopener">Demo de 3 minutos, en inglés</a></li>
+        <li><a href="https://sadiadvertising-ship-it.github.io/testigos-del-bolido/" target="_blank" rel="noopener">Visor 3D de las trayectorias</a></li>
+        <li><a href="https://github.com/sadiadvertising-ship-it/testigos-del-bolido" target="_blank" rel="noopener">Código abierto en GitHub</a></li>
+      </ul>
+      <p class="nota mencion">START, un podcast que entrevista a fundadores de IA, <a href="https://x.com/thestartpod/status/2118436941855068200" target="_blank" rel="noopener">citó el proyecto en X</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Diego Burbano · Cali, Colombia</p>
+    <a href="/diego/">Sobre Diego</a>
+    <a href="/">KAVY CORP</a>
+  </footer>
+</body>
+</html>

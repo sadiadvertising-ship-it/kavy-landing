@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apoya a Diego Burbano en X</title>
+  <meta name="description" content="Un like, un repost o un comentario en X para el proyecto de Diego Burbano, hecho en Cali, en la hackathon global de Meta." />
+  <meta name="robots" content="noindex" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="color-scheme" content="light" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Apoya a Diego Burbano en X" />
+  <meta property="og:description" content="Su proyecto, hecho en Cali, compite en la hackathon global de Meta. Solo cuenta lo que pase en X, hasta el domingo." />
+  <meta property="og:url" content="https://www.kavycorp.com/apoya/" />
+  <meta property="og:locale" content="es_CO" />
+  <meta property="og:image" content="https://www.kavycorp.com/bolido/og-2.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231650C4'/%3E%3C/svg%3E" />
+  <style>
+    :root { --azul: #1650c4; --tinta: #0f1a2e; --suave: #55617a; --linea: #dfe5f0; }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { margin: 0; background: #fff; color: var(--tinta); font: 400 17px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 440px; margin: 0 auto; padding: 32px 20px 40px; }
+    .quien { display: flex; align-items: center; gap: 12px; }
+    .quien img { width: 52px; height: 52px; border-radius: 50%; }
+    .quien strong { display: block; line-height: 1.25; }
+    .quien span { color: var(--suave); font-size: 15px; }
+    h1 { margin: 26px 0 10px; font-size: 34px; line-height: 1.1; letter-spacing: -0.02em; font-weight: 800; }
+    .linea { margin: 0 0 24px; color: var(--suave); }
+    .boton { display: block; width: 100%; padding: 17px 20px; border: 0; border-radius: 14px; background: var(--azul); color: #fff; font: inherit; font-weight: 700; font-size: 19px; text-align: center; text-decoration: none; cursor: pointer; }
+    .boton:active { background: #0f3f9f; }
+    .boton:focus-visible, .copiar:focus-visible, a:focus-visible { outline: 3px solid #8fb0ee; outline-offset: 2px; }
+    .ayuda { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--linea); }
+    .ayuda[hidden] { display: none; }
+    .ayuda h2 { margin: 0 0 6px; font-size: 17px; }
+    .ayuda p { margin: 0 0 12px; font-size: 16px; color: var(--suave); }
+    .copiar { width: 100%; padding: 13px 16px; border: 1.5px solid var(--azul); border-radius: 12px; background: #fff; color: var(--azul); font: inherit; font-weight: 700; cursor: pointer; }
+    .sin-x { margin: 30px 0 0; font-size: 16px; color: var(--suave); }
+    a { color: var(--azul); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="quien">
+      <img src="/bolido/avatar.jpg" width="52" height="52" alt="" />
+      <div><strong>Diego Burbano</strong><span>@diegoburbano_ai</span></div>
+    </div>
+    <h1>Apóyame con un like en X</h1>
+    <p class="linea">Mi proyecto, hecho en Cali, compite en la hackathon global de Meta. Solo cuenta lo que pase en X, hasta el domingo.</p>
+    <a id="abrir" class="boton" href="https://x.com/diegoburbano_ai/status/2118026054111494458">Abrir en X y dar like</a>
+    <section id="ayuda" class="ayuda" hidden>
+      <h2>¿No se abrió la app o te pide iniciar sesión?</h2>
+      <p>En Instagram o TikTok, toca el menú de arriba (⋯) y elige abrir en el navegador. También puedes copiar el enlace y pegarlo en tu navegador.</p>
+      <button id="copiar" class="copiar" type="button">Copiar enlace</button>
+    </section>
+    <p class="sin-x">¿No tienes X? <a href="https://wa.me/?text=Mira%20este%20proyecto%20de%20Diego%20Burbano%2C%20hecho%20en%20Cali%3A%20una%20IA%20que%20calcula%20de%20d%C3%B3nde%20vino%20una%20bola%20de%20fuego.%20Si%20tienes%20X%2C%20ap%C3%B3yalo%20aqu%C3%AD%3A%20https%3A%2F%2Fwww.kavycorp.com%2Fapoya%2F">Compártelo por WhatsApp</a> con alguien que tenga, o <a href="/bolido/">mira qué hace el proyecto</a>.</p>
+  </main>
+  <script>
+    (function () {
+      var ID = "2118026054111494458";
+      var WEB = "https://x.com/diegoburbano_ai/status/" + ID;
+
+      // Instagram and TikTok open links in their own browser, without the X session. The app link is what skips that login.
+      function appLink(ua) {
+        if (/android/i.test(ua)) {
+          return "intent://x.com/diegoburbano_ai/status/" + ID + "#Intent;scheme=https;package=com.twitter.android;S.browser_fallback_url=" + encodeURIComponent(WEB) + ";end";
+        }
+        if (/iphone|ipad|ipod/i.test(ua)) return "twitter://status?id=" + ID;
+        return null;
+      }
+
+      var ayuda = document.getElementById("ayuda");
+      document.getElementById("abrir").addEventListener("click", function (e) {
+        var link = appLink(navigator.userAgent);
+        if (!link) return;
+        e.preventDefault();
+        window.location.href = link;
+        setTimeout(function () { if (!document.hidden) ayuda.hidden = false; }, 1500);
+      });
+
+      var copiar = document.getElementById("copiar");
+      copiar.addEventListener("click", function () {
+        function listo() { copiar.textContent = "Enlace copiado"; }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(WEB).then(listo, function () { window.prompt("Copia este enlace:", WEB); });
+        } else {
+          window.prompt("Copia este enlace:", WEB);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

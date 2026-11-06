@@ -331,5 +331,31 @@
     <a href="/diego/">Sobre Diego</a>
     <a href="/">KAVY CORP</a>
   </footer>
+  <script>
+    (function () {
+      var ID = "2118026054111494458";
+      var WEB = "https://x.com/diegoburbano_ai/status/" + ID;
+
+      // Instagram and TikTok open links in their own browser, without the X session. On a phone the post buttons go to the X app instead.
+      function appLink(ua) {
+        if (/android/i.test(ua)) {
+          return "intent://x.com/diegoburbano_ai/status/" + ID + "#Intent;scheme=https;package=com.twitter.android;S.browser_fallback_url=" + encodeURIComponent(WEB) + ";end";
+        }
+        if (/iphone|ipad|ipod/i.test(ua)) return "twitter://status?id=" + ID;
+        return null;
+      }
+
+      var link = appLink(navigator.userAgent);
+      if (!link) return;
+      document.querySelectorAll('a[href^="https://x.com/"][href*="' + ID + '"]').forEach(function (a) {
+        a.addEventListener("click", function (e) {
+          e.preventDefault();
+          window.location.href = link;
+          // Without the app installed the phone stays on this page, so fall back to the post on the web.
+          setTimeout(function () { if (!document.hidden) window.location.href = WEB; }, 1500);
+        });
+      });
+    })();
+  </script>
 </body>
 </html>

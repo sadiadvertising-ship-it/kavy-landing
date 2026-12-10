@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/consultorios", "destination": "https://consultorio-abierto.vercel.app/consultorios" },
+    { "source": "/consultorios/:path*", "destination": "https://consultorio-abierto.vercel.app/consultorios/:path*" }
+  ]
+}
